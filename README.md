@@ -10,7 +10,7 @@
 
 ## 1. Descripción del proyecto
 
-El proyecto **Sistema de Detección de Fraude Transaccional** tiene como objetivo desarrollar una solución inteligente para identificar y clasificar transacciones financieras potencialmente fraudulentas en una fintech de pagos digitales que opera en América Latina.
+El proyecto **Sistema de Detección de Fraude Transaccional** tiene como0 objetivo desarrollar una solución inteligente para identificar y clasificar transacciones financieras potencialmente fraudulentas en una fintech de pagos digitales que opera en América Latina.
 
 Con el crecimiento del volumen de transacciones entre usuarios, comercios y billeteras digitales, también aumenta el riesgo de fraude. La revisión manual de todas las operaciones se vuelve cada vez menos eficiente, generando desafíos operativos y de seguridad.
 
