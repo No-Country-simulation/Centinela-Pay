@@ -34,6 +34,7 @@ Además, cada alerta deberá presentar una explicación comprensible sobre los p
 | Waner Acosta | Wanersalvadora@gmail.com | Admin |
 | Lisane Lucia Zanatta | [@laisallz](https://github.com/laisallz) | Admin |
 
+
 **Permisos solicitados:** se solicita el nivel de acceso **Admin** para los cinco integrantes del equipo.
 
 > Importante: esta lista documenta la solicitud de permisos. El nivel Admin debe ser concedido por una persona propietaria o administradora de la organización o del repositorio, mediante la configuración de acceso de GitHub. La inclusión de un integrante en este README no concede permisos automáticamente.
