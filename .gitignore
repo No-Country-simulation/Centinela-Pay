@@ -1,2 +1,5 @@
 .env
 .venv
+*.csv
+
+fraud_detection/data/raw/
