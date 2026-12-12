@@ -24,6 +24,44 @@ El sistema deberá clasificar las transacciones en tres categorías:
 
 Además, cada alerta deberá presentar una explicación comprensible sobre los principales factores que llevaron a la clasificación.
 
+## 2. Estructura del Proyecto
+
+```
+centinela-pay/
+├── frontend/                    # Frontend React (UI de análisis)
+│   ├── src/
+│   │   ├── components/         # Componentes reutilizables
+│   │   ├── pages/             # Páginas principales
+│   │   ├── App.jsx            # Rutas
+│   │   └── index.css          # Estilos Tailwind
+│   ├── package.json
+│   ├── tailwind.config.js
+│   └── README.md              # Instrucciones del frontend
+│
+├── API_ENDPOINTS.md            # Especificación de endpoints (para backend)
+├── FRONTEND.md                 # Documentación del frontend
+├── RESUMEN_ESTRUCTURA.md       # Resumen técnico
+└── README.md                   # Este archivo
+```
+
+### Carpetas principales:
+
+- **`frontend/`** - Aplicación React con:
+  - Dashboard con estadísticas
+  - Análisis de nuevas transacciones
+  - Listado y detalle de casos
+  - Interfaz con Tailwind CSS
+
+- **`API_ENDPOINTS.md`** - Especificación completa de los endpoints que el backend debe exponer
+
+### Para ejecutar el frontend:
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
 ## 2. Integrantes del equipo
 
 | Integrante | Usuario / contacto | Acceso solicitado |
