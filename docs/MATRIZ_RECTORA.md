@@ -1,9 +1,10 @@
 # MATRIZ RECTORA DE TRABAJO | V2.0
-**Proyecto:** Sistema de Detección de Fraude Transaccional - Ciberseguridad  
-**Equipo:** S12-26-equipo 7 - **Centinela Pay**  
-**Vigencia:** Semanas 1 a 5 (07 Diciembre 2026 - 07 Enero 2027)  
-**Elaborado por:** Célula Project Manager  
-**Fecha:** 15 de Diciembre de 2026  
+
+> **Proyecto:** Sistema de Detección de Fraude Transaccional - Ciberseguridad  
+> **Equipo:** S12-26-equipo 7 - **Centinela Pay**  
+> **Vigencia:** Semanas 1 a 5 (07 Diciembre 2026 - 07 Enero 2027)  
+> **Elaborado por:** Célula Project Manager  
+> **Fecha:** 15 de Diciembre de 2026  
 
 ---
 
