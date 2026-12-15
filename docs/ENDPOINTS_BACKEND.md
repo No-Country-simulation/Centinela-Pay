@@ -1,6 +1,8 @@
-# Endpoints para el Backend - Centinela Pay
+# Contrato Oficial de Endpoints REST — Backend / Frontend
 
-Acá están los endpoints que el frontend necesita. Es importante que sigan exactamente estos formatos en requests y responses para que todo conecte sin problemas.
+> **Autoría técnica:** Waner (`@Wanersalvadora`) — Célula de Frontend  
+> **Estandarización y formato documental:** Enrique (`@HenryH11`) — Project Manager  
+> **Proyecto:** Centinela Pay 
 
 ---
 
@@ -357,7 +359,3 @@ Todos los errores deben seguir este formato:
 - Cuando una transacción no tiene historial, tratar como historial insuficiente (no es fraude automáticamente)
 
 ---
-
-**Cualquier duda con los endpoints, pregunta. Esto es importante que conecte bien con el frontend.**
-
-Gracias.
