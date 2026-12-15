@@ -1,7 +1,10 @@
 # Prácticas de Ciberseguridad desde el Código
 
 > **Autoría técnica:** Ángel (`@Arcanalyra`) — Célula de Ciberseguridad y Backend  
-> **Estandarización y formato documental:** Enrique (`@HenryH11`) — Project Manager  
+> **Estandarización y formato documental:** Enrique (`@HenryH11`) — Project Manager
+> **Proyecto:** Centinela Pay
+
+---
 
 ## 1. Acceso a la base de datos (PostgreSQL)
 * **Consultas parametrizadas siempre** (nunca concatenar *strings* con datos del CSV o de la API). Es la defensa principal contra inyección SQL.
