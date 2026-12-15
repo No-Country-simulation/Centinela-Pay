@@ -24,14 +24,14 @@ El sistema evalúa cada transacción comparándola contra el comportamiento hist
 
 ### II.1. Las 5 Reglas Explicables y Pesos Iniciales
 
-| Regla / Variable | Condición de Activación | Puntos |
-| :--- | :--- | :---: |
-| **Importe inusual** | Compra supera significativamente el promedio habitual (ej. `> 3` desviaciones estándar con historial suficiente). | **+30** |
-| **Frecuencia inusual** | Muchas más compras de lo normal en ventana de tiempo (ej. `> 3x` frecuencia habitual). | **+25** |
-| **Dispositivo nuevo** | El dispositivo de la compra no aparece en el historial conocido del medio de pago. | **+20** |
-| **Dirección inusual** | La dirección de compra no coincide con las observadas anteriormente. | **+15** |
-| **Correo inusual** | El dominio del correo no se había utilizado antes para ese medio de pago. | **+10** |
-| **Tope Máximo** | La suma total nunca supera los 100 puntos. | **100** |
+| Código (`rule_code`) | Regla / Variable | Condición de Activación | Puntos |
+| :--- | :--- | :--- | :---: |
+| `UNUSUAL_AMOUNT` | **Importe inusual** | Compra supera significativamente el promedio habitual (ej. `> 3` desviaciones estándar con historial suficiente). | **+30** |
+| `UNUSUAL_FREQUENCY` | **Frecuencia inusual** | Muchas más compras de lo normal en ventana de tiempo (ej. `> 3x` frecuencia habitual). | **+25** |
+| `NEW_DEVICE` | **Dispositivo nuevo** | El dispositivo de la compra no aparece en el historial conocido del medio de pago. | **+20** |
+| `UNUSUAL_ADDRESS` | **Dirección inusual** | La dirección de compra no coincide con las observadas anteriormente. | **+15** |
+| `UNUSUAL_EMAIL` | **Correo inusual** | El dominio del correo no se había utilizado antes para ese medio de pago. | **+10** |
+| — | **Tope Máximo** | La suma total nunca supera los 100 puntos. | **100** |
 
 ### II.2. Umbrales de Decisión Sugerida
 * **0 – 29 puntos (Riesgo bajo):** `APPROVED` — Continuar normalmente.
@@ -58,7 +58,7 @@ El sistema evalúa cada transacción comparándola contra el comportamiento hist
 ---
 
 ## IV. SEMANA 1 - Línea Base y Arquitectura Inicial
-**Período:** Del 07 al 13 de Diciembre 2027  
+**Período:** Del 07 al 13 de Diciembre 2026  
 **Objetivo Semanal (Compuerta 1):** Establecer estructura del equipo, modelo relacional de 10 tablas, contratos de API y estándares de ciberseguridad.
 
 | Célula | Tareas Realizadas (Línea Base) | Artefacto Generado | Estado / Validación |
@@ -71,7 +71,7 @@ El sistema evalúa cada transacción comparándola contra el comportamiento hist
 ---
 
 ## V. SEMANA 2 - Ingesta IEEE-CIS, Perfilamiento y Motor de 5 Reglas
-**Período:** Del 14 al 20 de Diciembre 2027  
+**Período:** Del 14 al 20 de Diciembre 2026  
 **Objetivo Semanal (Compuerta 2):** Contratos versionados en `docs/`, pipeline ETL operativo sobre IEEE-CIS, construcción de perfiles históricos y motor determinístico de 5 reglas funcionando.
 
 | Célula | Tareas y Límites Operativos | Ruta Exacta del Entregable en `develop` | Criterio de Aceptación (Verificable) |
@@ -84,7 +84,7 @@ El sistema evalúa cada transacción comparándola contra el comportamiento hist
 ---
 
 ## VI. SEMANA 3 - Integración API FastAPI, PostgreSQL y Dashboard
-**Período:** Del 21 al 27 de Diciembre 2027  
+**Período:** Del 21 al 27 de Diciembre 2026  
 **Objetivo Semanal (Compuerta 3):** Conexión real punta a punta entre PostgreSQL, el Motor de 5 Reglas, la API FastAPI y el Dashboard del analista.
 
 | Célula | Tareas y Límites Operativos | Ruta Exacta del Entregable en `develop` | Criterio de Aceptación (Verificable) |
