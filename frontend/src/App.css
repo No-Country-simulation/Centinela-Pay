@@ -46,25 +46,28 @@ h3 {
   border-radius: 8px;
   text-align: center;
   flex: 1;
-  color: white;
+  color: #333;
+  background-color: white;
+  border-left: 4px solid;
 }
 
 .kpi.low {
-  background-color: #4caf50;
+  border-left-color: #4caf50;
 }
 
 .kpi.medium {
-  background-color: #ff9800;
+  border-left-color: #ff9800;
 }
 
 .kpi.high {
-  background-color: #f44336;
+  border-left-color: #f44336;
 }
 
 .kpi .number {
   font-size: 36px;
   font-weight: bold;
   margin: 10px 0;
+  color: #333;
 }
 
 /* Section */
@@ -98,6 +101,7 @@ h3 {
 .transactions-table td {
   padding: 12px;
   border-bottom: 1px solid #eee;
+  color: #333;
 }
 
 .transactions-table tbody tr:hover {
@@ -110,51 +114,57 @@ h3 {
   border-radius: 4px;
   font-size: 12px;
   font-weight: bold;
-  color: white;
+  color: #333;
+  background-color: white;
+  border: 2px solid;
 }
 
 .risk-badge.low {
-  background-color: #4caf50;
+  border-color: #4caf50;
 }
 
 .risk-badge.medium {
-  background-color: #ff9800;
+  border-color: #ff9800;
 }
 
 .risk-badge.high {
-  background-color: #f44336;
+  border-color: #f44336;
 }
 
 /* Button */
 button {
   padding: 8px 16px;
-  background-color: #007bff;
-  color: white;
-  border: none;
+  background-color: white;
+  color: #007bff;
+  border: 2px solid #007bff;
   border-radius: 4px;
   cursor: pointer;
   font-size: 14px;
+  font-weight: bold;
 }
 
 button:hover {
-  background-color: #0056b3;
+  background-color: #007bff;
+  color: white;
 }
 
 .close-btn {
-  background-color: #6c757d;
-  margin-top: 15px;
+  color: #6c757d;
+  border-color: #6c757d;
 }
 
 .close-btn:hover {
-  background-color: #5a6268;
+  background-color: #6c757d;
+  color: white;
 }
 
 /* Rules */
 .rules-container {
-  background-color: #f9f9f9;
+  background-color: white;
   padding: 15px;
   border-radius: 4px;
   margin-top: 10px;
+  border-left: 4px solid #f44336;
 }
 
 .rule-item {
@@ -169,3 +179,4 @@ button:hover {
   color: #f44336;
   font-weight: bold;
 }
+
